@@ -35,8 +35,4 @@ Mostly harmless personal experiments.
   </tr>
 </table>
 
-
-
-
-
-
+<!-- Everything here made sense to me at some point. -->
